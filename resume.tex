@@ -94,7 +94,7 @@
       {DePaul University}{Chicago, IL}
       {Master of Science in Computer Science}{Sept. 2025 -- June 2027} 
       \resumeItemListStart
-        \resumeItem{Coursework: Distributed Systems, Applied Algorithms and Structures, DBMS, Real-Time System Architecture}
+        \resumeItem{Coursework: Real-Time System Architecture, Distributed Systems, Applied Algorithms and Structures, DBMS}
       \resumeItemListEnd
       
     \resumeSubheading
@@ -108,7 +108,7 @@
       {VIT Bhopal}{India}
       {Bachelor of Technology in Computer Science}{Jun. 2018 -- Jun. 2022}
       \resumeItemListStart
-        \resumeItem{Coursework: Data Structures, Algorithms, DBMS, Operating Systems, Computer Architecture, Soft Computing, Computer Networks, Theory of Computation \& Compiler Design}
+        \resumeItem{Coursework: Computer Architecture, Data Structures, Algorithms, Operating Systems, Theory of Computation \& Compiler Design, Computer Networks, DBMS}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
@@ -119,11 +119,11 @@
       {Designare Solutions Pvt Ltd}{Mumbai, India}
       {Full Stack Developer}{March 2022 -- August 2025} 
       \resumeItemListStart
-        \resumeItem{Developed and deployed full stack applications using React, Node.js, Python and PostgreSQL, improving scalability and performance.}
-        \resumeItem{Designed distributed APIs and optimised data pipelines, reducing query time by ~25\%.}
-        \resumeItem{Managed production deployments on Google Cloud, maintaining 99.9\% uptime.} 
+        \resumeItem{Built and shipped production software in Python and JavaScript (React, Node.js, PostgreSQL) over three years, improving scalability and performance.}
+        \resumeItem{Designed distributed APIs and optimised Python data pipelines over large production datasets, reducing query time by ~25\%.}
+        \resumeItem{Automated build and release workflows on Google Cloud, accelerating deployment iteration while maintaining 99.9\% uptime.} 
         \resumeItem{Implemented secure user authentication and role-based access control (RBAC).}
-        \resumeItem{Collaborated with stakeholders to define requirements and deliver on time.}
+        \resumeItem{Coordinated with engineers and stakeholders to define requirements and deliver on schedule.}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
@@ -133,21 +133,21 @@
       \resumeProjectHeading
           {\textbf{Space Invaders Game Engine} $|$ \emph{C\#, Azul Engine, IrrKlang}}{}
           \resumeItemListStart
-            \resumeItem{Architected a C\# game engine implementing \textbf{14+ GoF design patterns} and \textbf{SOLID principles}, utilizing a \textbf{State pattern} for scene management and a \textbf{Composite tree} for hierarchical game objects.}
-            \resumeItem{Eliminated runtime heap allocation spikes via a universal \textbf{Object Pool} system and optimized GPU memory usage through \textbf{Proxy and Flyweight} sprite rendering.}
+            \resumeItem{Traced and eliminated \textbf{runtime heap allocation spikes} in the real-time frame loop via a universal \textbf{Object Pool} system, and optimized \textbf{GPU memory usage} through \textbf{Proxy and Flyweight} sprite rendering.}
+            \resumeItem{Architected the engine on \textbf{14+ GoF design patterns} and \textbf{SOLID principles}, utilizing a \textbf{State pattern} for scene management and a \textbf{Composite tree} for hierarchical game objects.}
             \resumeItem{Engineered a decoupled collision system using \textbf{Visitor and Observer} patterns for double-dispatch resolution and a \textbf{Command pattern} priority queue for timed game events}
           \resumeItemListEnd
       \resumeProjectHeading 
           {\textbf{IQGeo (Telecom/GIS Platform)} $|$ \emph{Python (Pyramid), JavaScript}}{}
           \resumeItemListStart
-            \resumeItem{Developed backend APIs and React modules to visualize large geospatial datasets, optimizing spatial queries to \textbf{reduce data retrieval time by 25\%}}
-            \resumeItem{Architected scalable Python (Pyramid) APIs to handle complex spatial queries, improving data retrieval efficiency for telecom clients.}
+            \resumeItem{Profiled and optimized spatial queries over large geospatial datasets, \textbf{reducing data retrieval time by 25\%}}
+            \resumeItem{Architected scalable Python (Pyramid) backend APIs handling complex spatial queries, and React modules to visualize the results for telecom clients.}
           \resumeItemListEnd
       \resumeProjectHeading
           {\textbf{Leisurely} $|$ \emph{React, PostgreSQL, GCP}}{}
           \resumeItemListStart
             \resumeItem{Built a custom CMS and high-performance React application, maintaining \textbf{99.9\% uptime on GCP} while reducing database query latency by 25\%}
-            \resumeItem{Integrated Google Analytics to capture user events, leveraging "what/when" data insights to drive platform engagement and operational efficiency}
+            \resumeItem{Instrumented the platform with Google Analytics event capture, using the resulting metrics to drive engagement and operational efficiency}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
@@ -155,169 +155,10 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: Python, JavaScript, TypeScript, Java, Kotlin, C\# }  \\
-     \textbf{Frameworks/Libraries}{: React, Node.js, Pyramid, MaterialUI, TailwindCSS, PyTorch, TensorFlow}  \\
+     \textbf{Languages}{: Python, C\#, Java, JavaScript, TypeScript, Kotlin }  \\
+     \textbf{Frameworks/Libraries}{: PyTorch, TensorFlow, React, Node.js, Pyramid, MaterialUI, TailwindCSS}  \\
      \textbf{Databases}{: PostgreSQL, MySQL, Oracle}  \\
-     \textbf{Tools}{: Google Cloud, GitHub, Docker, Jenkins, CI/CD, REST APIs, Jest} 
-    }}
- \end{itemize}
-
-%-------------------------------------------
-\end{document}%-------------------------
-% Resume in Latex
-% Author : Prithvi Chakravarthy
-% Based off of: https://github.com/sb2nov/resume
-% License : MIT
-%------------------------
-
-\documentclass[letterpaper,11pt]{article}
-
-\usepackage{latexrender}
-\usepackage[empty]{fullpage}
-\usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage{color}
-\usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
-\usepackage{fancyhdr}
-\usepackage[english]{babel}
-\usepackage{tabularx}
-\input{glyphtounicode}
-
-\pagestyle{fancy}
-\fancyhf{} 
-\fancyfoot{}
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
-
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1.0in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
-
-\urlstyle{same}
-
-\raggedbottom
-\raggedright
-\setlength{\tabcolsep}{0in}
-
-% Sections formatting
-\titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
-
-\pdfgentounicode=1
-
-%-------------------------
-% Custom commands
-\newcommand{\resumeItem}[1]{
-  \item\small{
-    {#1 \vspace{-2pt}}
-  }
-}
-
-\newcommand{\resumeSubheading}[4]{
-  \vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & #2 \\
-      \textit{\small#3} & \textit{\small #4} \\
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-}
-
-\newcommand{\resumeProjectHeading}[2]{
-    \item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \small#1 & #2 \\
-    \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
-\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
-
-%-------------------------------------------
-%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-
-\begin{document}
-
-\begin{center}
-    \textbf{\Huge \scshape Prithvi Chakravarthy} \\ \small
-    (347) 681-1434 $|$ \href{mailto:pchakrav@depaul.edu}{pchakrav@depaul.edu} $|$ 
-    \href{https://linkedin.com/in/yourprofile}{linkedin.com/in/prithvi-chakravarthy}
-\end{center}
-
-%-----------EDUCATION-----------
-\section{Education}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {DePaul University}{Chicago, IL}
-      {Master of Science in Computer Science}{Sept. 2025 -- Present} 
-      \resumeItemListStart
-        \resumeItem{Coursework: Distributed Systems, Applied Algorithms and Structures, DBMS, Real-Time System Architecture}
-      \resumeItemListEnd
-      
-    \resumeSubheading
-      {BITS Pilani, WILP}{India}
-      {Postgraduate Certificate in AI/ML}{Oct. 2023 -- Oct. 2024}
-      \resumeItemListStart
-        \resumeItem{Coursework: Deep Learning, Neural Networks, Text Mining, Feature Engineering, Unsupervised Learning}
-      \resumeItemListEnd
-
-    \resumeSubheading
-      {VIT Bhopal}{India}
-      {Bachelor of Engineering in Computer Science}{2018 -- 2022}
-  \resumeSubHeadingListEnd
-
-%-----------EXPERIENCE-----------
-\section{Experience}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {Designare Solutions Pvt Ltd}{Remote / India}
-      {Full Stack Developer}{March 2022 -- August 2025} 
-      \resumeItemListStart
-        \resumeItem{Developed and deployed full-stack applications using React, Node.js, Python, and PostgreSQL.}
-        \resumeItem{Designed distributed APIs and optimized data pipelines, reducing query time by ~25\%.}
-        \resumeItem{Managed production deployments on Google Cloud, maintaining 99.9\% uptime.} 
-        \resumeItem{Implemented secure user authentication and role-based access control (RBAC).}
-      \resumeItemListEnd
-  \resumeSubHeadingListEnd
-
-%-----------PROJECTS-----------
-\section{Projects}
-    \resumeSubHeadingListStart
-      \resumeProjectHeading
-          {\textbf{IQGeo (Telecom/GIS Platform)} $|$ \emph{Python (Pyramid), JavaScript}}{}
-          \resumeItemListStart
-            \resumeItem{Developed backend APIs to handle large geospatial datasets for telecom infrastructure.}
-            \resumeItem{Applied distributed system concepts to ensure low-latency data access for clients.}
-          \resumeItemListEnd
-      \resumeProjectHeading
-          {\textbf{Leisurely (Villa Booking Platform)} $|$ \emph{React, PostgreSQL, GCP}}{}
-          \resumeItemListStart
-            \resumeItem{Designed REST APIs and database schemas, achieving a 25\% reduction in query response time.}
-            \resumeItem{Integrated secure payment flows and role-based user authentication.}
-          \resumeItemListEnd
-      \resumeProjectHeading
-          {\textbf{Stable Diffusion Image Generation} $|$ \emph{Python, PyTorch, Jupyter}}{}
-          \resumeItemListStart
-            \resumeItem{Fine-tuned Stable Diffusion models to generate domain-specific high-quality images.}
-            \resumeItem{Applied preprocessing and evaluation techniques to improve generative output quality.}
-          \resumeItemListEnd
-    \resumeSubHeadingListEnd
-
-%-----------PROGRAMMING SKILLS-----------
-\section{Technical Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
-    \small{\item{
-     \textbf{Languages}{: Python, JavaScript, TypeScript, Java, Kotlin}  \\
-     \textbf{Frameworks}{: React, Node.js, Pyramid, MaterialUI, TailwindCSS, PyTorch, TensorFlow}  \\
-     \textbf{Databases}{: PostgreSQL, MySQL, Oracle}  \\
-     \textbf{Tools}{: Google Cloud, GitHub, Docker, Jenkins, CI/CD, REST APIs, Agile, Distributed Systems} 
+     \textbf{Tools}{: Docker, Jenkins, CI/CD, Google Cloud, GitHub, REST APIs, Jest} 
     }}
  \end{itemize}
 
