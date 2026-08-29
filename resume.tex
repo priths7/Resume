@@ -149,11 +149,11 @@
             \resumeItem{Architected scalable Python (Pyramid) APIs to handle complex spatial queries, improving data retrieval efficiency for telecom clients.}
             \resumeItemListEnd
       \resumeProjectHeading
-          {\textbf{Leisurely (Booking Platform)} $|$ \emph{React, GCP, TypeScript, PostgreSQL}}{}
+          {\textbf{Distributed File Retrieval Engine} $|$ \emph{Java, gRPC, ZeroMQ, Protocol Buffers}}{}
           \resumeItemListStart
-            \resumeItem{Built a high-performance React application and a custom CMS for property management, optimizing data-driven operational workflows.}
-            \resumeItem{Designed REST APIs and database schemas that reduced query latency by 25\% while maintaining 99.9\% uptime on GCP}
-            \resumeItem{Integrated Google Analytics to capture user events, utilizing "what/when" data insights to improve platform engagement.}
+            \resumeItem{Built a concurrent distributed file-indexing and search engine with a transport-agnostic core, implemented over both a custom \textbf{ZeroMQ Router-Dealer} broker and \textbf{gRPC}.}
+            \resumeItem{Designed a thread-pool worker architecture achieving \textbf{~22 MB/s aggregate indexing throughput} across concurrent clients, with a thread-safe inverted index using fine-grained locking.}
+            \resumeItem{Implemented Boolean AND search with posting-list intersection and \textbf{protobuf}-defined RPCs, validated via a custom multi-client benchmarking harness.}
             \resumeItemListEnd
     \resumeSubHeadingListEnd
 
@@ -162,7 +162,7 @@
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
      \textbf{Languages}{: Python, JavaScript, TypeScript, Java, C\#, Kotlin} \\
-     \textbf{Frameworks/Tools}{: React, Node.js, GCP, Firebase, Android, Docker, Amplitude, PyTorch } \\
+     \textbf{Frameworks/Tools}{: React, Node.js, GCP, Firebase, Android, Docker, Amplitude, PyTorch, gRPC, ZeroMQ } \\
      \textbf{Databases}{: PostgreSQL, MySQL, Oracle}
     }}
  \end{itemize}
