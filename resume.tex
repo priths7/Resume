@@ -112,11 +112,12 @@
     \resumeSubheading
       {Designare Solutions Pvt Ltd}{Mumbai, India}
       {Full Stack Developer}{March 2022 -- August 2025}
-      \resumeItemListStart
-        \resumeItem{Engineered and deployed a diverse portfolio of full-stack applications, including \textbf{Geospatial (GIS)}, \textbf{Social Media (Mobile)}, and \textbf{Booking} platforms using React, Node.js, Python, and Kotlin.}
-        \resumeItem{Architected scalable REST and \textbf{Distributed APIs}, optimizing complex spatial and relational queries to achieve a consistent \textbf{25\% reduction in data retrieval latency} across enterprise platforms}
-        \resumeItem{Managed cloud-native infrastructure on \textbf{Google Cloud Platform (GCP)}, implementing \textbf{Cron-driven automation} for data synchronization and maintaining \textbf{99.9\% uptime} for high-traffic services.}
-      \resumeItemListEnd
+    \resumeItemListStart
+        \resumeItem{Shipped full-stack \textbf{GIS}, \textbf{mobile social media}, and \textbf{booking} platforms using React, Node.js, Python, and Kotlin.}
+        \resumeItem{Architected REST and \textbf{distributed APIs}, tuning spatial and relational queries for a \textbf{25\% cut in retrieval latency}.}
+        \resumeItem{Ran \textbf{GCP} infrastructure with \textbf{cron-driven} data synchronization, sustaining \textbf{99.9\% uptime}.}
+        \resumeItem{Implemented Firebase Auth and \textbf{RBAC}, and wrote design docs and runbooks.}
+        \resumeItemListEnd
   \resumeSubHeadingListEnd
 
 %-----------PROJECTS-----------
@@ -137,13 +138,6 @@
             \resumeItem{Implemented a decoupled collision system using \textbf{Visitor and Observer} patterns with double-dispatch.}
           \resumeItemListEnd
       \resumeProjectHeading
-          {\textbf{SIMD Math Library \& Particle System Optimization} $|$ \emph{C++, SSE Intrinsics, VS Profiler}}{}
-          \resumeItemListStart
-            \resumeItem{Profiled and refactored an unoptimized particle system across \textbf{16 measured changelists}, making its update/draw loop \textbf{7.5$\times$ faster} with zero memory leaks.}
-            \resumeItem{Replaced \texttt{std::list} with pooled intrusive lists via placement new, applied RVO and hoisted loop invariants (\textbf{2.0$\times$ → 5.1$\times$}), then moved vector/matrix math to SSE (\textbf{→ 7.1$\times$}).}
-            \resumeItem{Wrote SSE intrinsics for 4$\times$4 matrix multiply (\textbf{6.4$\times$} faster, with \textbf{proxy objects} to fuse chained multiplies), matrix-vector and LERP routines (\textbf{2.4--4.0$\times$}), and line-point intersection (\textbf{8.1$\times$}).}
-          \resumeItemListEnd
-      \resumeProjectHeading
           {\textbf{Custom Memory System \& Cache-Efficient Data Layouts} $|$ \emph{C++, Placement New, Data Alignment}}{}
           \resumeItemListStart
             \resumeItem{Built a heap memory manager from scratch with \textbf{next-fit} allocation, an address-ordered free list, block headers and secret back-pointers for \textbf{coalescing}, running \textbf{2.4$\times$ faster than the default allocator} on a stress test.}
@@ -155,8 +149,8 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: Python, C++, JavaScript, TypeScript, Java, C\#, Kotlin} \\
-     \textbf{Frameworks/Tools}{: gRPC, ZeroMQ, Docker, GCP, React, Node.js, PyTorch, Visual Studio Profiler, Perforce } \\
+     \textbf{Languages}{: Java, C++, C\#, Python, Kotlin, JavaScript, TypeScript} \\
+     \textbf{Frameworks/Tools}{: gRPC, ZeroMQ, Docker, GCP, React, Node.js, Protocol Buffers, Git, Visual Studio Profiler and Perforce } \\
      \textbf{Databases}{: PostgreSQL, MySQL, Oracle}
     }}
  \end{itemize}
